@@ -21,9 +21,9 @@ Die frühe Code-Zuordnung anhand der Zeichenlänge ist nicht zuverlässig und da
 
 ## Maßgebliche Weiterentwicklung
 
-Für die aktuelle Android-Scan-Zentrale siehe [TRAKUNA](https://github.com/mouzzlii/Fuck). Für die übergreifende Integrationsarchitektur siehe [multi-carrier-gateway](https://github.com/mouzzlii/multi-carrier-gateway).
+Für die aktuelle TRAKUNA-2.0-Android-Entwicklung siehe [Pakete-Scanner](https://github.com/mouzzlii/Pakete-Scanner) (aktuelle Draft-Kette: [PR #36](https://github.com/mouzzlii/Pakete-Scanner/pull/36) → [PR #38](https://github.com/mouzzlii/Pakete-Scanner/pull/38); noch TEST ONLY und nicht gemergt). [Fuck](https://github.com/mouzzlii/Fuck) bleibt die frühere TRAKUNA-1.x-Referenz. Für Architektur und Carrier-Verträge siehe das private [multi-carrier-gateway](https://github.com/mouzzlii/multi-carrier-gateway).
 
-Dieses Repository bleibt als historischer Entwicklungsstand erhalten. Es wurden keine Projektdateien gelöscht.
+Dieses Repository bleibt als historischer Entwicklungsstand erhalten. Die tatsächlich eingebundenen App-Quellen und die kanonische Android-Manifestdatei bleiben erhalten. Drei fehlplatzierte Altdateien außerhalb der Android-Build-Struktur werden in einem separaten Maintenance-PR entfernt.
 
 ## Build
 
